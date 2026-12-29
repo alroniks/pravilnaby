@@ -1,0 +1,24 @@
+{
+  "name": "pravilna",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Правілы беларускай арфаграфіі і пунктуацыі ў тэрмінале",
+  "homepage": "https://pravilna.by",
+  "repository": "github:alroniks/pravilnaby",
+  "type": "module",
+  "bin": {
+    "pravilna": "cli/pravilna.mjs"
+  },
+  "files": [
+    "cli/pravilna.mjs",
+    "cli/rules.mjs",
+    "cli/search.mjs",
+    "content/rules/*.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test cli/pravilna.test.mjs"
+  }
+}
